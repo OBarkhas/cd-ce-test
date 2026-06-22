@@ -6,13 +6,13 @@ const server = serve({
     "/*": index,
 
     "/api/hello": {
-      async GET() {
+      async GET(req) {
         return Response.json({
           message: "Hello, world!",
           method: "GET",
         });
       },
-      async PUT() {
+      async PUT(req) {
         return Response.json({
           message: "Hello, world!",
           method: "PUT",
